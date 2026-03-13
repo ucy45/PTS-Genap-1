@@ -1,0 +1,110 @@
+/* Reset dasar */
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f4f4f4;
+}
+
+/* Header */
+.Toko{
+    background:#222;
+    color:white;
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+/* Menu navigasi */
+.permulaan a{
+    text-decoration:none;
+    color:white;
+    margin-left:15px;
+    padding:8px 15px;
+    background:#444;
+    border-radius:6px;
+}
+
+.permulaan a:hover{
+    background:#ce515c;
+}
+
+/* Hero image */
+.hero img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+}
+
+/* Judul */
+h2{
+    text-align:center;
+    margin-top:25px;
+}
+
+/* Paragraf */
+p{
+    width:80%;
+    margin:auto;
+    line-height:1.6;
+    text-align:center;
+}
+
+/* Layanan list */
+ol{
+    width:60%;
+    margin:auto;
+    margin-top:15px;
+    line-height:1.8;
+}
+
+/* Koleksi mobil */
+h4{
+    margin-top:30px;
+}
+
+div img{
+    display:block;
+    margin:auto;
+}
+
+/* Form kontak */
+form{
+    width:400px;
+    margin:30px auto;
+    background:rgb(187, 99, 99);
+    padding:20px;
+    border-radius:8px;
+}
+
+input, textarea{
+    width:100%;
+    padding:8px;
+}
+
+button{
+    background:#536dc5;
+    color:rgb(84, 207, 191);
+    border:none;
+    padding:10px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#b12868;
+}
+
+/* Footer */
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:40px;
+}
